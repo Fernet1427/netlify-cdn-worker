@@ -10,5 +10,5 @@
     "esModuleInterop": true,
     "types": []
   },
-  "include": ["netlify/edge-functions/**/*.ts"]
+  "include": ["netlify/edge-functions/**/*.ts", "src/types/**/*.d.ts"]
 }
