@@ -1,0 +1,12 @@
+# Netlify build configuration for the CDN reverse-proxy worker.
+# No build step is required – the edge function is deployed as TypeScript
+# and compiled automatically by Netlify's Deno-based edge runtime.
+
+[build]
+  publish = "public"
+
+# Route every request through the proxy edge function so that this
+# Netlify site acts as a full reverse proxy to your VPS backend.
+[[edge_functions]]
+  path = "/*"
+  function = "proxy"

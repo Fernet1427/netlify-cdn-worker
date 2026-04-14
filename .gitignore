@@ -1,0 +1,12 @@
+# Dependencies (only needed for local type-checking, not for Netlify deployment)
+node_modules/
+
+# Netlify CLI cache
+.netlify/
+
+# Local environment secrets – never commit real values
+.env
+
+# OS / editor artefacts
+.DS_Store
+*.swp

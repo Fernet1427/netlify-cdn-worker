@@ -1,0 +1,18 @@
+{
+  "name": "netlify-cdn-worker",
+  "version": "1.0.0",
+  "description": "Netlify Edge Function that acts as a reverse proxy / CDN-fronting layer for Xray / 3x-ui DPI bypass",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rqzbeh/netlify-cdn-worker.git"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@netlify/edge-functions": "^3.0.6",
+    "typescript": "^6.0.2"
+  }
+}
